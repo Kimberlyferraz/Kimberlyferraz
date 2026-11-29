@@ -16,7 +16,7 @@
   Estudante de Análise e Desenvolvimento de Sistemas • Construindo soluções, um nível por vez.
 </p>
 
-Olá! Sou Kim, graduada em Jornalismo e técnica em Design Gráfico, atualmente estudante de **Análise e Desenvolvimento de Sistemas (ADS)**.
+Olá! Sou a Kim, graduada em Jornalismo e técnica em Design Gráfico, atualmente estudante de **Análise e Desenvolvimento de Sistemas (ADS)**.
 
 Minha trajetória combina comunicação, criatividade e tecnologia. Estou desenvolvendo minha base em programação por meio de projetos práticos e buscando uma oportunidade de **estágio em tecnologia** para aprender, colaborar e evoluir profissionalmente.
 
