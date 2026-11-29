@@ -97,6 +97,10 @@ Uma trilha sonora para este universo neon, noturno e cheio de ideias.
     <p>
   <a href="https://wa.me/5511994933680" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-(11)%2099493--3680-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+    <p>
+    <a href="https://www.instagram.com/crykimmy/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Instagram-crykimmy-D34B9B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
   </a>
 </p>
   </a>
