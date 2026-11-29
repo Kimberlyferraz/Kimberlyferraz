@@ -1,3 +1,4 @@
+
 <!-- KIM.EXE | Profile README -->
 
 <p align="center">
@@ -32,14 +33,36 @@ Minha trajetória combina comunicação, criatividade e tecnologia. Estou desenv
 
 **Tecnologias em aprendizado e prática:**
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<p align="center">
+
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  </a>
+
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  </a>
+
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
+  </a>
+
+  <a href="https://www.python.org/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  </a>
+
+  <a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  </a>
+
+  <a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  </a>
+
+  <a href="https://docs.github.com/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
 </p>
 
 ## 🕹️ QUEST LOG — PROJETOS EM DESTAQUE
@@ -89,26 +112,26 @@ Uma trilha sonora para este universo neon, noturno e cheio de ideias.
 <h2 align="center">📡 CONNECT WITH ME</h2>
 
 <p align="center">
-  <a href="https://wa.me/5511994933680" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+
+  <a href="https://wa.me/5511994933680" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   &nbsp;
-  <a href="https://www.instagram.com/crykimmy/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-D34B9B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+
+  <a href="https://www.instagram.com/crykimmy/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-D34B9B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/kimberlyferraz/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+
+  <a href="https://www.linkedin.com/in/kimberlyferraz/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
+
   <a href="mailto:kimberlyferraz2017@hotmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D34B9B?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+    <img src="https://img.shields.io/badge/E--mail-D34B9B?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
-</p>
-</a>
-  </a>
-</p>
-  </a>
+
 </p>
 
 <p align="center">
