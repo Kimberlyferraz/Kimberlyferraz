@@ -1,75 +1,103 @@
-# 🎮 KIM.EXE | Kimberly Ferraz
+<!-- KIM.EXE | Profile README -->
 
-![Status](https://img.shields.io/badge/STATUS-PLAYER%201- D34B9B?style=for-the-badge)
-![ADS](https://img.shields.io/badge/COURSE-ANALYSIS%20%26%20SYSTEMS-36C9E8?style=for-the-badge)
+<p align="center">
+  <img src="kim-exe-banner.png" alt="KIM.EXE — Kimberly Ferraz em seu setup arcade" width="100%" />
+</p>
 
-> INITIALIZING DEVELOPER PROFILE...
->
-> Welcome to my digital world!
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-PLAYER%201-D34B9B?style=for-the-badge&labelColor=241333" alt="Status: Player 1" />
+  <img src="https://img.shields.io/badge/ADS-IN%20PROGRESS-36C9E8?style=for-the-badge&labelColor=241333" alt="ADS em andamento" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-INTERNSHIP-36A879?style=for-the-badge&labelColor=241333" alt="Aberta a oportunidades de estágio" />
+</p>
 
-Olá! Sou Kimberly Ferraz, estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, interessada em tecnologia, desenvolvimento de soluções digitais e análise de dados.
+<h2 align="center">👾 PLAYER 01 — KIMBERLY FERRAZ</h2>
 
-Atualmente, estou construindo minha jornada na programação, desenvolvendo projetos práticos e ampliando meus conhecimentos em diferentes áreas da tecnologia.
+<p align="center">
+  Estudante de Análise e Desenvolvimento de Sistemas • Construindo soluções, um nível por vez.
+</p>
 
-## 👾 TECH STACK
+Olá! Sou Kimberly Ferraz, graduada em Jornalismo e técnica em Design Gráfico, atualmente estudante de **Análise e Desenvolvimento de Sistemas (ADS)**.
 
-**Linguagens e tecnologias em aprendizado:**
+Minha trajetória combina comunicação, criatividade e tecnologia. Estou desenvolvendo minha base em programação por meio de projetos práticos e buscando uma oportunidade de **estágio em tecnologia** para aprender, colaborar e evoluir profissionalmente.
 
-- HTML5
-- CSS3
-- JavaScript
-- Python
-- SQL
-- Git e GitHub
-
-## 🚀 AREAS OF INTEREST
+## 🎮 LEVEL SELECT — ÁREAS DE INTERESSE
 
 - Desenvolvimento Web
-- Engenharia e Análise de Dados
+- Análise e Engenharia de Dados
 - Inteligência Artificial
 - Cibersegurança
 - Desenvolvimento de Software
 
-## 💻 MY PROJECTS
+## 🧩 INVENTORY — TECNOLOGIAS
 
-| Projeto | Descrição |
-|---|---|
-| Orçamento Violet Wave | Projeto de organização financeira |
-| Pokémon Search | Projeto de busca de Pokémon |
-| Sistema de Cadastro | Exercício de desenvolvimento web |
-| Sistema de Elevador | Desafio de lógica com Python |
+**Tecnologias em aprendizado e prática:**
 
-## 📚 CURRENTLY LEARNING
-
-- Lógica de programação
-- Desenvolvimento Web
-- Python
-- Banco de Dados
-- Versionamento com Git e GitHub
-
-## 📫 CONNECT WITH ME
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kimberly%20Ferraz-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/kimberlyferraz)
-
----
-
-<p align="center">
-  <i>INSERT COIN TO CONTINUE...</i>
-  <br>
-  🎮 KIM.EXE — LEVEL UP EVERY DAY
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-<!--
-**Kimberlyferraz/Kimberlyferraz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🕹️ QUEST LOG — PROJETOS EM DESTAQUE
 
-Here are some ideas to get you started:
+### 📄 Currículo online — Kimberly Ferraz
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Página de currículo desenvolvida com HTML e CSS, reunindo apresentação profissional, formação, experiências e projetos.
+
+<p>
+  <a href="https://github.com/Kimberlyferraz/curriculo-05-11">
+    <img src="https://img.shields.io/badge/VER%20REPOSIT%C3%93RIO-241333?style=for-the-badge&logo=github&logoColor=36C9E8" alt="Ver repositório do currículo" />
+  </a>
+</p>
+
+### 💜 Orçamento Violet Wave
+
+Aplicação web de organização financeira, construída com HTML, CSS e JavaScript.
+
+### 🔥 Pokémon Search
+
+Projeto de busca e consulta de Pokémon, praticando estruturação de páginas e funcionalidades com JavaScript.
+
+### 🛗 Sistema de Elevador
+
+Desafio de lógica de programação desenvolvido em Python.
+
+## 📚 CURRENT QUEST — ESTUDOS
+
+- Lógica de programação e resolução de problemas
+- Desenvolvimento Web
+- Python e banco de dados
+- Git e GitHub
+- Fundamentos de análise de dados
+
+## 🎧 NOW PLAYING — MY VIBE
+
+**Arctic Monkeys — You're So Dark**
+
+Uma trilha sonora para este universo neon, noturno e cheio de ideias.
+
+<p>
+  <a href="https://open.spotify.com/track/1go7dWxLl1q4m7kyuifwRG">
+    <img src="https://img.shields.io/badge/OUVIR_NO_SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Ouvir You're So Dark, de Arctic Monkeys, no Spotify" />
+  </a>
+</p>
+
+## 📡 CONNECT
+
+<p>
+  <a href="https://www.linkedin.com/in/kimberlyferraz/">
+    <img src="https://img.shields.io/badge/LinkedIn-CONNECT-36C9E8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=241333" alt="Conectar no LinkedIn" />
+  </a>
+  <a href="mailto:kimberlyferraz2017@hotmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-D34B9B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=241333" alt="Enviar e-mail" />
+  </a>
+</p>
+
+<p align="center">
+  <i>INSERT COIN TO CONTINUE...</i><br />
+  <strong>🎮 KIM.EXE — LEVEL UP EVERY DAY</strong>
+</p>
