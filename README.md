@@ -1,7 +1,7 @@
 <!-- KIM.EXE | Profile README -->
 
 <p align="center">
-  <img src="kim-exe-banner.png.png" alt="KIM.EXE — Kimberly Ferraz em seu setup arcade" width="100%" />
+  <img src="kim-banner.png" alt="KIM.EXE — Kimberly Ferraz em seu setup arcade" width="100%" />
 </p>
 
 <p align="center">
