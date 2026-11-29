@@ -86,22 +86,25 @@ Uma trilha sonora para este universo neon, noturno e cheio de ideias.
   </a>
 </p>
 
-## 📡 CONNECT
+<h2 align="center">📡 CONNECT WITH ME</h2>
 
-<p>
-  <a href="https://www.linkedin.com/in/kimberlyferraz/">
-    <img src="https://img.shields.io/badge/LinkedIn-CONNECT-36C9E8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=241333" alt="Conectar no LinkedIn" />
-  </a>
-  <p>
-  <a href="mailto:kimberlyferraz2017@hotmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT-D34B9B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=241333" alt="Enviar e-mail" />
-  </p>
-    <p>
+<p align="center">
   <a href="https://wa.me/5511994933680" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-(11)%2099493--3680-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-    </p>
-    <a href="https://www.instagram.com/crykimmy/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Instagram-crykimmy-D34B9B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/crykimmy/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-D34B9B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/kimberlyferraz/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="mailto:kimberlyferraz2017@hotmail.com">
+    <img src="https://img.shields.io/badge/E--mail-D34B9B?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+  </a>
+</p>
 </a>
   </a>
 </p>
