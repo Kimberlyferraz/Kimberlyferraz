@@ -62,7 +62,7 @@ Aplicação web de organização financeira, construída com HTML, CSS e JavaScr
 
 Projeto de busca e consulta de Pokémon, praticando estruturação de páginas e funcionalidades com JavaScript.
 
-### 🛗 Sistema de Elevador
+### 🛗 Sistema de Elevador (Em processo)
 
 Desafio de lógica de programação desenvolvido em Python.
 
