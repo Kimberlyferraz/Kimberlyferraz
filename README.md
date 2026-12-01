@@ -29,6 +29,7 @@ Busco uma oportunidade de **estágio em tecnologia** para aprender com desafios 
 
 - **Análise de Dados:** interesse em interpretação de informações, identificação de padrões e apoio à tomada de decisão.
 - **Desenvolvimento Web:** prática de programação e construção de interfaces por meio de projetos pessoais e acadêmicos.
+- **Cybersecurity:** interesse em segurança da informação, proteção de sistemas, fundamentos de redes e identificação de vulnerabilidades.
 
 ## 🧩 INVENTORY — TECNOLOGIAS
 
